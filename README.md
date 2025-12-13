@@ -12,8 +12,6 @@ O sistema permite o gerenciamento dos dados por meio de requisições HTTP.
 
 - JavaScript
 
-- CORS
-
 # ▶️ Como executar o projeto
 
 Acesse a pasta do backend:
